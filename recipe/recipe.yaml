@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.0"
+  version: "6.1"
   test_modules:
     - zope.traversing.browser.tests
     - zope.traversing.tests.test_conveniencefunctions
@@ -20,7 +20,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zope.traversing/zope_traversing-${{ version }}.tar.gz
-  sha256: bd27945c4434f225ad451d8664d7b023306e40b6563060fce821e89f12b82412
+  sha256: d4679198c039c5f95f635b3943979838b16ba2e3b0d8a1e9bb81df9691e74d73
 
 build:
   number: 0
@@ -34,7 +34,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - transaction
     - zope.component
     - zope.i18n
