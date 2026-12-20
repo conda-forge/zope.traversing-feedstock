@@ -34,7 +34,6 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - setuptools
     - transaction
     - zope.component
     - zope.i18n
